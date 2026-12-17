@@ -1,4 +1,4 @@
-# Grok2API
+# ⚡ Grok2API
 
 > Turn Grok web accounts into an **OpenAI‑compatible API** — with a clean admin dashboard, concurrent account login automation, live console, usage/quota tracking, and image generation (Grok Imagine).
 
@@ -6,7 +6,7 @@ Grok2API is a reverse proxy that speaks the **OpenAI API dialect** (`/v1/chat/co
 
 It ships with a modern **Next.js admin panel** (monochrome, Grok‑style) to manage the account pool, API keys, usage logs, live quota, a built‑in chat/image playground, and a live event console.
 
-> ⚠️ **Unofficial.** Not affiliated with, endorsed by, or connected to xAI/Grok. For educational use with accounts you own. See [Disclaimer](#disclaimer).
+> ⚠️ **Unofficial.** Not affiliated with, endorsed by, or connected to xAI/Grok. For educational use with accounts you own. See [Disclaimer](#-disclaimer).
 
 ---
 
@@ -24,7 +24,7 @@ It ships with a modern **Next.js admin panel** (monochrome, Grok‑style) to man
 
 ---
 
-## 🧭 Architecture
+## 🏗️ Architecture
 
 ```
                          ┌──────────────────────────────────────────┐
@@ -164,7 +164,7 @@ See **[DEPLOY.md](DEPLOY.md)** for VPS (PM2 + nginx) and Docker instructions.
 
 ---
 
-## 🔒 Security notes
+## 🔐 Security notes
 
 - Change `GROK2_ADMIN_PASS`. Keep the backend port private (behind nginx / localhost) and expose only the admin‑ui, which proxies to it.
 - `.admin_secret`, the SQLite DB, `*.har`, account lists, and generated media are **git‑ignored** — never commit them.
@@ -172,7 +172,7 @@ See **[DEPLOY.md](DEPLOY.md)** for VPS (PM2 + nginx) and Docker instructions.
 
 ---
 
-## ⚠️ Disclaimer
+## 🚨 Disclaimer
 
 This project is an **independent, unofficial** tool and is **not affiliated with, authorized, or endorsed by xAI or Grok**. It automates a browser login and proxies the Grok web interface. Using it may violate Grok/xAI’s Terms of Service and can get accounts rate‑limited or banned. It is provided **for educational and personal use with accounts you own**, with **no warranty**. You are solely responsible for how you use it, including compliance with all applicable terms and laws. The authors accept no liability.
 
